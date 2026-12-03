@@ -1,5 +1,11 @@
 # @trackwire/nuxt
 
+## 0.1.2
+
+### Patch Changes
+
+- 1ee589f: Add the `debug` option, on by default in development, which turns on the tracker's debug log.
+
 ## 0.1.1
 
 ### Patch Changes
