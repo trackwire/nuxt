@@ -31,6 +31,7 @@ Driver modules (`@trackwire/*/nuxt`) install this module themselves. The build f
 | Option | Default | Description |
 |---|---|---|
 | `enabled` | `true` | When `false`, the tracker is created but never booted: no scripts load and no events are sent |
+| `debug` | `true` in development | Logs the booted drivers and every dispatched event to the browser console, see [Debugging](https://github.com/trackwire/core#debugging) |
 | `currency` | — | Default currency of events |
 | `consent` | `{ driver: 'none' }` | Consent driver config |
 | `drivers` | `{}` | Tracking driver configs, keyed by names you choose |

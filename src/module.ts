@@ -9,6 +9,7 @@ export type { DriverImport } from './DriverManifest';
 
 export interface ModuleOptions {
   enabled: boolean
+  debug: boolean
   currency?: string
   consent: ConsentDriverConfig
   drivers: Record<string, TrackingDriverConfig>
@@ -49,11 +50,12 @@ export default defineNuxtModule<ModuleOptions>({
   moduleDependencies: {
     '@nuxt/scripts': {},
   },
-  defaults: {
+  defaults: nuxt => ({
     enabled: true,
+    debug: nuxt.options.dev,
     consent: { driver: 'none' },
     drivers: {},
-  },
+  }),
   setup(options, nuxt) {
     const resolver = createResolver(import.meta.url);
 
