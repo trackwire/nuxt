@@ -66,7 +66,7 @@ tracker?.dispatch('auth.login', { method: 'google' });
 
 `useTracker()` and `nuxtApp.$tracker` are `undefined` on the server.
 
-The tracker plugin is named `tracking`. Plugins that add gates or shared parameters should depend on it:
+The tracker plugin is named `tracking`. Plugins that add gates, shared parameters or middleware should depend on it:
 
 ```ts
 export default defineNuxtPlugin({
