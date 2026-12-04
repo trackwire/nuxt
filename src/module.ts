@@ -78,7 +78,7 @@ export default defineNuxtModule<ModuleOptions>({
 
       addTypeTemplate({
         filename: 'types/tracking-drivers.d.ts',
-        getContents: () => [...manifest.packages().map(name => `import ${JSON.stringify(name)};`), 'export {};', ''].join('\n'),
+        getContents: () => ['@trackwire/nuxt', ...manifest.packages()].map(name => `import ${JSON.stringify(name)};`).concat('export {};', '').join('\n'),
       }, { nuxt: true, node: true });
     });
   },
