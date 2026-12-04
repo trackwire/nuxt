@@ -1,6 +1,6 @@
 {
   "name": "@trackwire/nuxt",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Nuxt integration for @trackwire/core.",
   "license": "MIT",
   "type": "module",
