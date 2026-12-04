@@ -1,5 +1,11 @@
 # @trackwire/nuxt
 
+## 0.2.0
+
+### Minor Changes
+
+- 044e0ef: Require `@trackwire/core` 0.2.0, whose catalog covers the standard events of every supported service.
+
 ## 0.1.2
 
 ### Patch Changes
