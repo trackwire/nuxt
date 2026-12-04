@@ -28,4 +28,32 @@ describe('DriverManifest', () => {
       '',
     ].join('\n'));
   });
+
+  it('calls each setup once with its config after the drivers are registered', () => {
+    const manifest = new DriverManifest()
+      .trackingDriver('umami', { from: '@trackwire/umami', name: 'UmamiDriver' })
+      .setup({ from: '@trackwire/capacitor', name: 'setupCapacitor', config: 'capacitor' })
+      .setup({ from: '@trackwire/capacitor', name: 'setupCapacitor', config: 'capacitor' })
+      .setup({ from: 'my-plugin', name: 'setupMyPlugin' });
+
+    expect(manifest.packages()).toEqual(['@trackwire/umami', '@trackwire/capacitor', 'my-plugin']);
+    expect(manifest.renderPlugin()).toBe([
+      `import { defineNuxtPlugin } from '#app/nuxt';`,
+      `import { UmamiDriver as Driver0 } from "@trackwire/umami";`,
+      `import { setupCapacitor as Setup0 } from "@trackwire/capacitor";`,
+      `import { setupMyPlugin as Setup1 } from "my-plugin";`,
+      '',
+      'export default defineNuxtPlugin({',
+      `  name: 'tracking:drivers',`,
+      `  dependsOn: ['tracking'],`,
+      '  setup(nuxtApp) {',
+      '    const tracker = nuxtApp.$tracker;',
+      '    tracker.extend(Driver0);',
+      '    Setup0(tracker, nuxtApp.$config.public.tracking["capacitor"]);',
+      '    Setup1(tracker);',
+      '  },',
+      '});',
+      '',
+    ].join('\n'));
+  });
 });

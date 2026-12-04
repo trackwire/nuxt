@@ -89,6 +89,22 @@ nuxt.hook('tracking:drivers', (manifest) => {
 
 The class named by `name` is passed to `tracker.extend()`, so it needs a static `driver` name and a static `create(config)` method.
 
+## Registering a setup
+
+Modules that add gates, shared parameters or middleware without a plugin of their own register a setup function. It runs after the drivers are registered and before the tracker boots, with the tracker and, when `config` is given, that key of the `tracking` options:
+
+```ts
+nuxt.hook('tracking:drivers', (manifest) => {
+  manifest.setup({ from: 'my-plugin', name: 'setupMyPlugin', config: 'myPlugin' });
+});
+```
+
+```ts
+export function setupMyPlugin(tracker: Tracker, config: MyPluginConfig = {}): void {
+  tracker.shareParams(() => ({ app_version: config.version }));
+}
+```
+
 ## Development
 
 ```bash

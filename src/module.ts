@@ -5,7 +5,7 @@ import type {} from 'nuxt/app';
 import { DriverManifest } from './DriverManifest';
 
 export { DriverManifest } from './DriverManifest';
-export type { DriverImport } from './DriverManifest';
+export type { DriverImport, SetupImport } from './DriverManifest';
 
 export interface ModuleOptions {
   enabled: boolean
