@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackwire/.github/master/profile/assets/images/logo/dark/logo.svg">
-    <img alt="Trackwire" src="https://raw.githubusercontent.com/trackwire/.github/master/profile/assets/images/logo/light/logo.svg" width="214" height="60">
+    <img alt="TrackWire" src="https://raw.githubusercontent.com/trackwire/.github/master/profile/assets/images/logo/light/logo.svg" width="230" height="60">
   </picture>
 </p>
 
@@ -12,7 +12,7 @@
 [![TypeScript](https://img.shields.io/badge/types-included-0d9488?logo=typescript&logoColor=white)](https://www.npmjs.com/package/@trackwire/nuxt)
 [![License](https://img.shields.io/badge/license-MIT-0d9488)](https://github.com/trackwire/nuxt/blob/master/LICENSE)
 
-Nuxt module for [Trackwire](https://github.com/trackwire/core). It creates the tracker on the client, loads driver scripts through [`@nuxt/scripts`](https://scripts.nuxt.com) and boots the tracker when the app is created.
+Nuxt module for [TrackWire](https://github.com/trackwire/core). It creates the tracker on the client, loads driver scripts through [`@nuxt/scripts`](https://scripts.nuxt.com) and boots the tracker when the app is created.
 
 ```bash
 npm install @trackwire/core @trackwire/nuxt @trackwire/umami
