@@ -1,7 +1,16 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackwire/.github/master/profile/assets/images/logo/dark/logo.svg">
+    <img alt="Trackwire" src="https://raw.githubusercontent.com/trackwire/.github/master/profile/assets/images/logo/light/logo.svg" width="214" height="60">
+  </picture>
+</p>
+
 # @trackwire/nuxt
 
 [![CI](https://github.com/trackwire/nuxt/actions/workflows/ci.yml/badge.svg)](https://github.com/trackwire/nuxt/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/trackwire/nuxt/blob/master/LICENSE)
+[![npm](https://img.shields.io/npm/v/@trackwire/nuxt?color=0d9488)](https://www.npmjs.com/package/@trackwire/nuxt)
+[![TypeScript](https://img.shields.io/badge/types-included-0d9488?logo=typescript&logoColor=white)](https://www.npmjs.com/package/@trackwire/nuxt)
+[![License](https://img.shields.io/badge/license-MIT-0d9488)](https://github.com/trackwire/nuxt/blob/master/LICENSE)
 
 Nuxt module for [Trackwire](https://github.com/trackwire/core). It creates the tracker on the client, loads driver scripts through [`@nuxt/scripts`](https://scripts.nuxt.com) and boots the tracker when the app is created.
 
